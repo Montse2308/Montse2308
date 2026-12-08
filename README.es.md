@@ -36,9 +36,9 @@ Soy ingeniera de software, de San Luis Potosí, México. Trabajo full stack en s
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/h-activity-tall-dark.es.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-wide-dark.es.svg"><source media="(max-width: 600px)" srcset="assets/h-activity-tall-light.es.svg"><img src="assets/h-activity-wide-light.es.svg" alt="Actividad" width="100%"></picture>
 
-**2,433 contribuciones en el último año**<br>
-<sub>1,477 en repos privados · actualizado el 1 dic 2026</sub>
+**2,501 contribuciones en el último año**<br>
+<sub>1,555 en repos privados · actualizado el 8 dic 2026</sub>
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/activity-tall-dark.es.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/activity-wide-dark.es.svg"><source media="(max-width: 600px)" srcset="assets/activity-tall-light.es.svg"><img src="assets/activity-wide-light.es.svg" alt="Gráfica de contribuciones: 2,433 en el último año, 1,477 en repos privados." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/activity-tall-dark.es.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/activity-wide-dark.es.svg"><source media="(max-width: 600px)" srcset="assets/activity-tall-light.es.svg"><img src="assets/activity-wide-light.es.svg" alt="Gráfica de contribuciones: 2,501 en el último año, 1,555 en repos privados." width="100%"></picture>
 
 <sub>Ingeniería en Sistemas Inteligentes, UASLP · Premio Ceneval al Desempeño de Excelencia-EGEL<br>Fuera del código: fútbol, rugby y gym, poesía y filosofía, física, y el aire libre.</sub>
